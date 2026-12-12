@@ -6,6 +6,7 @@ Each blueprint has a drawing of the setup, the kit, the steps in order, what cha
 
 | Date | Job | Blueprint | On bkbuilt.com |
 |---|---|---|---|
+| 2026-12-11 | Rotted corner board replaced on a second-story gable | [Read](blueprints/2026-12-11-second-story-corner-board-replacement/README.md) | [Read](https://www.bkbuilt.com/blog/blueprint-second-story-corner-board-replacement) |
 | 2026-12-09 | Vinyl siding panel rehung at a porch roofline, about 15 ft up | [Read](blueprints/2026-12-09-vinyl-siding-panel-rehang/README.md) | [Read](https://www.bkbuilt.com/blog/blueprint-vinyl-siding-panel-rehang) |
 
 Tool pictures are illustrations. Job photos are cropped close and stripped of location data. General information, not instructions for your home.

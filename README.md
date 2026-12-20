@@ -1,6 +1,6 @@
-# BK Built job blueprints
+# Answer the Bell job blueprints
 
-How BK Built plans and runs home repair jobs around Mars, Cranberry Township and the North Hills of Pittsburgh. Every job we close gets a public blueprint: the plan we worked from, with the client, the address and our prices left out.
+How Answer the Bell plans and runs home repair jobs around Mars, Cranberry Township and the North Hills of Pittsburgh. Every job we close gets a public blueprint: the plan we worked from, with the client, the address and our prices left out.
 
 Each blueprint has a drawing of the setup, the kit, the steps in order, what changed on site, what we would do differently, and the manuals and safety guidance we follow.
 
